@@ -1,0 +1,3 @@
+order_id,user_id,order_date,product_id,price,quantity
+101,1,2023-12-01,501,100.00,2
+102,2,2023-12-02,502,150.00,1
